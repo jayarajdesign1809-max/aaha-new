@@ -1,0 +1,11 @@
+# Aaha Decor Events – robots.txt
+# Search engines and AI assistants (Googlebot, Bingbot, GPTBot, ClaudeBot, PerplexityBot, …) are welcome.
+
+User-agent: *
+Allow: /
+Disallow: /Admin/
+Disallow: /mail.php
+Disallow: /thank-you.php
+Disallow: /new-website/
+
+Sitemap: https://www.aahadecorevents.com/sitemap.xml
